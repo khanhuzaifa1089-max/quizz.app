@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-box">
+    <h1>Quiz App</h1>
+    <p>10 questions. 30 seconds.</p>
+
+    <div id="startScreen">
+      <label>Name:</label>
+      <input id="nameInput" type="text" />
+      <p id="welcomeText">Enter your name</p>
+      <button id="startBtn">Start</button>
+    </div>
+
+    <div id="quizScreen" class="hidden">
+      <p id="timerText">Time: 30</p>
+      <p id="questionNumber">Question 1</p>
+      <h2 id="questionText"></h2>
+      <div id="answerButtons"></div>
+    </div>
+
+    <div id="resultScreen" class="hidden">
+      <h2 id="resultText"></h2>
+      <p id="userNameText"></p>
+      <button id="restartBtn">Try Again</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

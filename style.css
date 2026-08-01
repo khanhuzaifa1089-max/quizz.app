@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  background: #e8f0fe;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.quiz-box {
+  background: #ffffff;
+  padding: 20px;
+  width: 320px;
+  margin: 50px auto;
+  border: 1px solid #333;
+}
+
+button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  margin: 8px 0;
+  width: 100%;
+  display: block;
+}
+
+input {
+  padding: 6px;
+  margin: 8px 0;
+  width: 90%;
+}
+
+.hidden {
+  display: none;
+}
